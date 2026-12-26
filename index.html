@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAMAC Properties — Buy Property in Dubai from India</title>
+  <meta name="description" content="DAMAC Properties Dubai — Studios, 1-BR Apartments from INR 1.9 Crores*, 5-BR Townhouses from INR 9.2 Crores*, 100% DLD Fee Waiver*, 50/50 Payment Plan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --damac-green: #063122;
+      --damac-green-deep: #072319;
+      --damac-slate: #37465a;
+      --damac-charcoal: #222926;
+      --damac-border: rgba(6, 49, 34, 0.10);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      color: var(--damac-charcoal);
+    }
+
+    body {
+      background: linear-gradient(150deg, #e5efea 0%, #f3f7f5 28%, #ebf3ef 56%, #f6f3ec 80%, #e4eee9 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, button, nav a, .font-heading {
+      font-family: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Ambient Soft Gradient Blobs */
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .ambient-orb {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(90px);
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 580px;
+      height: 580px;
+      top: -160px;
+      left: -140px;
+      background: radial-gradient(circle, rgba(6, 49, 34, 0.13) 0%, rgba(6, 49, 34, 0) 70%);
+      animation: floatOrb1 22s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: 640px;
+      height: 640px;
+      top: 34%;
+      right: -180px;
+      background: radial-gradient(circle, rgba(16, 108, 78, 0.11) 0%, rgba(16, 108, 78, 0) 70%);
+      animation: floatOrb2 26s ease-in-out infinite alternate;
+    }
+
+    .orb-3 {
+      width: 560px;
+      height: 560px;
+      bottom: -180px;
+      left: 20%;
+      background: radial-gradient(circle, rgba(186, 170, 140, 0.15) 0%, rgba(186, 170, 140, 0) 70%);
+      animation: floatOrb3 24s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatOrb1 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(55px, 40px, 0) scale(1.08); }
+    }
+    @keyframes floatOrb2 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-50px, 45px, 0) scale(1.09); }
+    }
+    @keyframes floatOrb3 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(40px, -35px, 0) scale(1.06); }
+    }
+
+    /* Sticky Executive Header */
+    .glass-nav {
+      background: rgba(7, 35, 25, 0.92);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+    }
+
+    #scrollProgress {
+      height: 2.5px;
+      width: 0%;
+      background: linear-gradient(90deg, #34d399 0%, #10b981 60%, #ffffff 100%);
+      transition: width 0.08s linear;
+    }
+
+    /* Frosted Translucent Luxury Surfaces */
+    .luxury-surface {
+      background: linear-gradient(165deg, rgba(255, 255, 255, 0.90) 0%, rgba(246, 250, 248, 0.80) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--damac-border);
+      box-shadow: 0 12px 34px rgba(6, 49, 34, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.25s ease,
+                  box-shadow 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .luxury-hover:hover {
+      transform: translateY(-5px);
+      border-color: rgba(6, 49, 34, 0.32);
+      box-shadow: 0 22px 46px rgba(6, 49, 34, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    .forest-panel {
+      background: linear-gradient(145deg, #063122 0%, #0b412e 52%, #072219 100%);
+      color: #ffffff;
+    }
+
+    /* Buttons with Sheen Sweep */
+    .btn-sheen {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-sheen::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.24) 50%, transparent 100%);
+      transition: left 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .btn-sheen:hover::after {
+      left: 145%;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #063122 0%, #0d4a34 100%);
+      color: #ffffff;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(6, 49, 34, 0.24);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      color: #ffffff;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .btn-wa:hover {
+      filter: brightness(1.07);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.28);
+    }
+
+    .btn-primary:active,
+    .btn-wa:active {
+      transform: scale(0.98);
+    }
+
+    /* Hero Cinematic Ken Burns */
+    .hero-kenburns {
+      animation: kenBurns 24s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.07) translate3d(-1%, -1%, 0); }
+    }
+
+    /* Segmented Tabs with Sliding Pill */
+    .seg-tabs-wrap {
+      position: relative;
+    }
+
+    .seg-indicator {
+      position: absolute;
+      top: 6px;
+      bottom: 6px;
+      left: 6px;
+      width: calc((100% - 12px) / 3);
+      border-radius: 0.875rem;
+      background: linear-gradient(135deg, #063122 0%, #0d4a34 100%);
+      box-shadow: 0 8px 20px rgba(6, 49, 34, 0.24);
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .seg-btn {
+      position: relative;
+      z-index: 1;
+      transition: color 0.25s ease;
+    }
+
+    .seg-btn.active {
+      color: #ffffff;
+    }
+
+    .tab-panel-anim {
+      animation: tabFadeSlide 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes tabFadeSlide {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Property & Community Image Zoom */
+    img {
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    .prop-img {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .prop-card:hover .prop-img {
+      transform: scale(1.06);
+    }
+
+    .prop-arrow {
+      display: inline-block;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .prop-card:hover .prop-arrow {
+      transform: translateX(5px);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Live Indicator Pulse */
+    .live-dot {
+      position: relative;
+    }
+
+    .live-dot::after {
+      content: "";
+      position: absolute;
+      inset: -3px;
+      border-radius: 9999px;
+      background: rgba(52, 211, 153, 0.55);
+      animation: pulseRing 2.1s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.8); opacity: 0.9; }
+      70% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    /* Modal Animation */
+    #lightboxModal.modal-open #modalBox {
+      animation: modalPop 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.94) translateY(16px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    /* Toast */
+    .toast-enter {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .toast-exit {
+      opacity: 0;
+      transform: translate(-50%, 14px);
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ambient-orb, .hero-kenburns, .live-dot::after { animation: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen selection:bg-[#063122] selection:text-white">
+
+  <!-- Ambient Soft Gradient Background -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- EXECUTIVE STICKY HEADER (Large, Readable Typography) -->
+  <header class="glass-nav sticky top-0 z-40 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-18 sm:h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <img
+          id="damacHeaderLogo"
+          src="https://v.fastcdn.co/u/a43967b2/64707170-0-damac-logo-en-white.svg"
+          alt="DAMAC Properties"
+          referrerpolicy="no-referrer"
+          class="h-7 sm:h-8 w-auto object-contain"
+        />
+        <span id="damacHeaderFallback" class="hidden font-heading text-lg font-bold tracking-[0.22em] text-white">DAMAC</span>
+      </a>
+
+      <!-- Clean, Readable Desktop Nav (14px Poppins) -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-2">
+        <a href="#top" class="px-4 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/10 transition">Overview</a>
+        <a href="#explore-section" data-jump-tab="properties" class="jump-tab px-4 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/10 transition">Properties</a>
+        <a href="#explore-section" data-jump-tab="communities" class="jump-tab px-4 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/10 transition">Communities</a>
+        <a href="#explore-section" data-jump-tab="whydubai" class="jump-tab px-4 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/10 transition">Why Dubai</a>
+        <a href="#contact-section" class="px-4 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/10 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="https://api.whatsapp.com/send?phone=97144016341&text=Hi%20DAMAC%20Properties%20team%2C%20I%20would%20like%20to%20enquire%20about%20buying%20property%20in%20Dubai%20from%20India."
+           target="_blank" rel="noopener noreferrer"
+           class="btn-wa btn-sheen hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold">
+          <span>WhatsApp</span>
+        </a>
+        <a href="tel:+97144016160"
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-[#063122] hover:bg-emerald-50 transition shadow-sm">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Call Now</span>
+        </a>
+      </div>
+    </div>
+    <div id="scrollProgress"></div>
+  </header>
+
+  <!-- SECTION 1: FULL-BLEED CINEMATIC HERO -->
+  <section id="top" class="relative w-full overflow-hidden bg-[#072319]">
+    <div class="relative min-h-[540px] sm:min-h-[600px] lg:min-h-[650px] flex items-end">
+      <img
+        src="https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915383-0-DAMAC-Hills-desktop-.webp"
+        alt="DAMAC Hills — A New Shade of Luxury Living in Dubai"
+        referrerpolicy="no-referrer"
+        class="hero-kenburns absolute inset-0 w-full h-full object-cover object-center"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-[#072319] via-[#072319]/55 to-black/25"></div>
+
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 pt-24 pb-12 sm:pb-16">
+        <!-- Top Hero Badges -->
+        <div class="flex flex-wrap items-center gap-3 mb-6">
+          <div class="inline-flex items-center gap-2.5 bg-[#072319]/75 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">
+            <img id="lilacLogo" src="https://v.fastcdn.co/u/a43967b2/66142045-0-lilac-logo-en-white.svg" alt="LILAC" referrerpolicy="no-referrer" class="h-4 w-auto object-contain" />
+            <span id="lilacFallback" class="hidden font-heading text-sm font-semibold text-white">LILAC</span>
+            <span class="text-white/40">|</span>
+            <span class="font-heading text-sm font-semibold text-white">DAMAC Hills</span>
+          </div>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium text-white bg-black/45 backdrop-blur-md border border-white/15">
+            <span class="live-dot w-2 h-2 rounded-full bg-emerald-400"></span>
+            Buy in Dubai from India
+          </span>
+        </div>
+
+        <!-- Hero Headline & Subcopy -->
+        <div class="max-w-3xl">
+          <p class="font-heading text-sm font-semibold tracking-wide text-emerald-200">
+            Studios &amp; 1-BR Apartments in Dubai · Official Investor Hub
+          </p>
+          <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mt-2.5 leading-[1.12]">
+            A New Shade of Luxury Living
+          </h1>
+          <p class="text-base sm:text-lg text-white/85 mt-4 leading-relaxed max-w-2xl">
+            Redefining luxury real estate in the Middle East since 1982 — 50,000+ homes delivered, tax-free rental yields up to 8–10%**, and UAE Golden Visa eligibility.
+          </p>
+        </div>
+
+        <!-- Clean Primary Action Row -->
+        <div class="flex flex-wrap items-center gap-3.5 mt-8">
+          <a href="#explore-section"
+             class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold font-heading bg-white text-[#063122] hover:bg-emerald-50 transition shadow-lg">
+            <span>Explore Properties</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=97144016341&text=Hi%20DAMAC%20Properties%20team%2C%20I%20would%20like%20to%20enquire%20about%20Dubai%20properties%20from%20India."
+             target="_blank" rel="noopener noreferrer"
+             class="btn-wa btn-sheen inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold font-heading shadow-lg">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 005.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 01-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 01-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.9 7c0 5.45-4.44 9.87-9.9 9.87zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+            </svg>
+            <span>WhatsApp Desk</span>
+          </a>
+          <button id="downloadVcfBtn" type="button"
+                  class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold font-heading text-white bg-white/12 hover:bg-white/20 backdrop-blur-md border border-white/25 transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+            <span>Save Contact (.vcf)</span>
+          </button>
+        </div>
+
+        <!-- Clean 4-Metric Glass Strip -->
+        <div class="mt-10 pt-7 border-t border-white/15 grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <div>
+            <div class="font-heading text-xl sm:text-2xl font-bold text-white">INR 1.9 Cr*</div>
+            <div class="text-sm text-white/75 mt-0.5">Starting Price</div>
+          </div>
+          <div>
+            <div class="font-heading text-xl sm:text-2xl font-bold text-white">100%</div>
+            <div class="text-sm text-white/75 mt-0.5">DLD Fee Waiver*</div>
+          </div>
+          <div>
+            <div class="font-heading text-xl sm:text-2xl font-bold text-white">INR 48,000</div>
+            <div class="text-sm text-white/75 mt-0.5">Per Month*</div>
+          </div>
+          <div>
+            <div class="font-heading text-xl sm:text-2xl font-bold text-white">50 / 50</div>
+            <div class="text-sm text-white/75 mt-0.5">Payment Plan*</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT: Spacious Single-Focus Editorial Sections -->
+  <main class="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20 space-y-20 sm:space-y-24">
+
+    <!-- SECTION 2: SIGNATURE LAUNCH BANNER (DAMAC ISLANDS 2) -->
+    <section class="reveal">
+      <div class="forest-panel rounded-[2rem] overflow-hidden shadow-2xl border border-[#063122]/30 grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-6 relative min-h-[260px] sm:min-h-[340px] overflow-hidden">
+          <img
+            src="https://images.ctfassets.net/zoq5l15g49wj/45ImYJagKjYj5hpJ5mPOA6/641be0e1ff6cfe81ee9e9b2883f3531a/DAMAC_Islands_2-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536"
+            alt="DAMAC Islands 2 — Pay Like Four, Live in Five"
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#063122]/60 via-transparent to-transparent"></div>
+        </div>
+        <div class="lg:col-span-6 p-7 sm:p-10 lg:p-12 flex flex-col justify-center space-y-5">
+          <img id="islandsLogo" src="https://v.fastcdn.co/u/a43967b2/65739600-0-damac-islands-2-logo.svg"
+               alt="DAMAC Islands 2" referrerpolicy="no-referrer"
+               class="h-7 w-auto object-contain object-left brightness-0 invert" />
+          <span id="islandsFallback" class="hidden font-heading text-sm font-semibold text-emerald-200">DAMAC Islands 2</span>
+
+          <div class="space-y-2">
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-white">Pay Like Four, Live in Five</h2>
+            <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+              Exclusive 5-BR Townhouses in Dubailand starting from <strong class="text-white">INR 9.2 Crores*</strong> — featuring a 16% down payment and 100% DLD fee waiver for India investors.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#enquiry-section"
+               class="px-7 py-3 rounded-full bg-white text-[#063122] hover:bg-emerald-50 text-sm font-semibold font-heading transition shadow-md">
+              Request Instant Call Back
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=97144016341&text=Hi%20DAMAC%20team%2C%20please%20share%20the%20brochure%20for%20DAMAC%20Islands%202."
+               target="_blank" rel="noopener noreferrer"
+               class="px-6 py-3 rounded-full bg-white/12 hover:bg-white/20 text-white border border-white/20 text-sm font-semibold font-heading transition">
+              Get Brochure on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: EXPLORE DAMAC DUBAI (Spacious Full-Width Showcase) -->
+    <section id="explore-section" aria-labelledby="explore-heading" class="space-y-8 scroll-mt-24 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="space-y-2 max-w-xl">
+          <p class="font-heading text-sm font-semibold uppercase tracking-wider text-[#063122]">Curated Portfolio</p>
+          <h2 id="explore-heading" class="font-heading text-2xl sm:text-4xl font-bold tracking-tight text-[#063122]">Explore DAMAC Dubai</h2>
+          <p class="text-sm sm:text-base text-[#37465a]">Tap any residence or master community for full-HD architectural views and official INR payment plans.</p>
+        </div>
+
+        <!-- Centered Clean Segmented Control -->
+        <div id="segTabs" class="luxury-surface seg-tabs-wrap p-1.5 rounded-2xl grid grid-cols-3 gap-1 w-full md:w-[420px] shrink-0">
+          <div id="segIndicator" class="seg-indicator" aria-hidden="true"></div>
+          <button type="button" data-tab="properties" data-idx="0" class="seg-btn active py-2.5 px-3 rounded-xl text-sm font-semibold">Properties (8)</button>
+          <button type="button" data-tab="communities" data-idx="1" class="seg-btn py-2.5 px-3 rounded-xl text-sm font-semibold text-[#37465a]">Communities</button>
+          <button type="button" data-tab="whydubai" data-idx="2" class="seg-btn py-2.5 px-3 rounded-xl text-sm font-semibold text-[#37465a]">Why Dubai</button>
+        </div>
+      </div>
+
+      <!-- TAB 1: 8 ICONIC PROPERTIES (Spacious 3-Col Grid on Desktop) -->
+      <div id="panel-properties" class="space-y-8 tab-panel-anim">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="luxury-surface rounded-2xl p-4 sm:p-5 flex items-center justify-between">
+            <span class="text-sm text-[#37465a]">Hotel Apartments</span>
+            <span class="font-heading text-base font-bold text-[#063122]">INR 1.4 Cr*</span>
+          </div>
+          <div class="luxury-surface rounded-2xl p-4 sm:p-5 flex items-center justify-between">
+            <span class="text-sm text-[#37465a]">Apartments</span>
+            <span class="font-heading text-base font-bold text-[#063122]">INR 1.9 Cr*</span>
+          </div>
+          <div class="luxury-surface rounded-2xl p-4 sm:p-5 flex items-center justify-between">
+            <span class="text-sm text-[#37465a]">Luxury Apartments</span>
+            <span class="font-heading text-base font-bold text-[#063122]">INR 7.8 Cr*</span>
+          </div>
+          <div class="luxury-surface rounded-2xl p-4 sm:p-5 flex items-center justify-between">
+            <span class="text-sm text-[#37465a]">Villas &amp; Townhouses</span>
+            <span class="font-heading text-base font-bold text-[#063122]">INR 9.2 Cr*</span>
+          </div>
+        </div>
+
+        <div id="iconicGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+
+      <!-- TAB 2: 5 MASTER COMMUNITIES -->
+      <div id="panel-communities" class="hidden space-y-8">
+        <div id="communitiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <div class="luxury-surface rounded-3xl p-6 sm:p-8 space-y-4">
+          <h3 class="font-heading text-base font-bold text-[#063122]">Curated Global Brand Collaborations</h3>
+          <div class="flex flex-wrap gap-2.5">
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Chelsea Residences</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Cavalli Tower</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Canal Heights 1 &amp; 2</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Edge by Rotana</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">DAMAC Towers by Paramount</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Trump International Golf Club</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Mandarin Oriental</span>
+            <span class="px-4 py-2 rounded-full text-sm font-medium bg-[#063122]/8 text-[#063122] border border-[#063122]/12">Radisson at DAMAC Hills</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: WHY DUBAI & TRACK RECORD -->
+      <div id="panel-whydubai" class="hidden space-y-8">
+        <div class="forest-panel rounded-3xl p-7 sm:p-10 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center shadow-xl">
+          <div>
+            <div class="font-heading text-2xl sm:text-3xl font-bold stat-counter" data-target="50000" data-suffix="+">50,000+</div>
+            <div class="text-sm text-white/75 mt-1">Homes Delivered*</div>
+          </div>
+          <div>
+            <div class="font-heading text-2xl sm:text-3xl font-bold stat-counter" data-target="54000" data-suffix="+">54,000+</div>
+            <div class="text-sm text-white/75 mt-1">In Progress*</div>
+          </div>
+          <div>
+            <div class="font-heading text-2xl sm:text-3xl font-bold stat-counter" data-target="100" data-suffix="+">100+</div>
+            <div class="text-sm text-white/75 mt-1">Global Awards</div>
+          </div>
+          <div>
+            <div class="font-heading text-2xl sm:text-3xl font-bold stat-counter" data-target="9" data-suffix="">9</div>
+            <div class="text-sm text-white/75 mt-1">Countries</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="luxury-surface luxury-hover rounded-2xl p-6">
+            <h3 class="font-heading text-base font-bold text-[#063122]">Higher Rental Yields</h3>
+            <p class="text-sm text-[#37465a] mt-2 leading-relaxed">Earn rental yields of up to 8–10%** annually, outperforming major global real estate hubs.</p>
+          </div>
+          <div class="luxury-surface luxury-hover rounded-2xl p-6">
+            <h3 class="font-heading text-base font-bold text-[#063122]">Zero Taxes</h3>
+            <p class="text-sm text-[#37465a] mt-2 leading-relaxed">Zero income tax, zero capital gains tax, and zero wealth tax on property returns.</p>
+          </div>
+          <div class="luxury-surface luxury-hover rounded-2xl p-6">
+            <h3 class="font-heading text-base font-bold text-[#063122]">UAE Golden Visa</h3>
+            <p class="text-sm text-[#37465a] mt-2 leading-relaxed">Qualifying real estate investments grant long-term residency and exclusive Golden Visa benefits.</p>
+          </div>
+          <div class="luxury-surface luxury-hover rounded-2xl p-6">
+            <h3 class="font-heading text-base font-bold text-[#063122]">Crypto Accepted</h3>
+            <p class="text-sm text-[#37465a] mt-2 leading-relaxed">Cryptocurrency payments are accepted (Bitcoin, Ethereum, and Tether) alongside flexible plans.</p>
+          </div>
+          <div class="luxury-surface luxury-hover rounded-2xl p-6">
+            <h3 class="font-heading text-base font-bold text-[#063122]">Communal Safety</h3>
+            <p class="text-sm text-[#37465a] mt-2 leading-relaxed">Dubai consistently ranks among the world's safest cities for families and global investors.</p>
+          </div>
+          <div class="luxury-surface luxury-hover rounded-2xl p-6">
+            <h3 class="font-heading text-base font-bold text-[#063122]">DAMAC Living App</h3>
+            <p class="text-sm text-[#37465a] mt-2 leading-relaxed">Manage service requests, secure online payments, and property updates effortlessly from India.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: DIRECT CONTACT DESK (Dedicated Spacious Band, Zero Truncation) -->
+    <section id="contact-section" aria-labelledby="contact-heading" class="space-y-6 scroll-mt-24 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="font-heading text-sm font-semibold uppercase tracking-wider text-[#063122]">24/7 Dubai &amp; India Desk</p>
+          <h2 id="contact-heading" class="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-[#063122] mt-1">Direct Investor Channels</h2>
+        </div>
+        <button id="shareHubBtn" type="button"
+                class="self-start sm:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-[#063122] luxury-surface hover:bg-white transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+          Share Hub Link
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Phone -->
+        <div class="luxury-surface luxury-hover rounded-3xl p-6 flex flex-col justify-between gap-5">
+          <div class="flex items-start gap-4">
+            <span class="w-12 h-12 rounded-2xl bg-[#063122]/10 text-[#063122] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <div class="text-sm text-[#37465a]">Sales Desk · Toll-Free 800-DAMAC</div>
+              <div class="font-heading text-base font-bold text-[#063122] mt-0.5">+971 4 401 6160</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <a href="tel:+97144016160" class="btn-primary btn-sheen flex-1 py-2.5 rounded-full text-sm font-semibold font-heading text-center">Call Now</a>
+            <button type="button" data-copy="+97144016160" class="copy-btn px-4 py-2.5 rounded-full text-sm font-medium text-[#37465a] bg-[#063122]/7 hover:bg-[#063122]/14 transition">Copy</button>
+          </div>
+        </div>
+
+        <!-- WhatsApp (Official WhatsApp Badge) -->
+        <div class="luxury-surface luxury-hover rounded-3xl p-6 flex flex-col justify-between gap-5">
+          <div class="flex items-start gap-4">
+            <span class="w-12 h-12 rounded-2xl bg-[#25D366] text-white flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 005.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 01-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 01-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.9 7c0 5.45-4.44 9.87-9.9 9.87zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+            </span>
+            <div>
+              <div class="text-sm text-[#37465a]">Official WhatsApp · Brochures</div>
+              <div class="font-heading text-base font-bold text-[#063122] mt-0.5">+971 4 401 6341</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <a href="https://api.whatsapp.com/send?phone=97144016341&text=Hi%20DAMAC%20Properties%20team%2C%20I%20would%20like%20to%20enquire%20about%20Dubai%20properties%20from%20India."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-wa btn-sheen flex-1 py-2.5 rounded-full text-sm font-semibold font-heading text-center">Start Chat</a>
+            <button type="button" data-copy="+97144016341" class="copy-btn px-4 py-2.5 rounded-full text-sm font-medium text-[#37465a] bg-[#063122]/7 hover:bg-[#063122]/14 transition">Copy</button>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="luxury-surface luxury-hover rounded-3xl p-6 flex flex-col justify-between gap-5">
+          <div class="flex items-start gap-4">
+            <span class="w-12 h-12 rounded-2xl bg-[#37465a]/10 text-[#37465a] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
+            <div class="min-w-0">
+              <div class="text-sm text-[#37465a]">Official Investor Advisory</div>
+              <div class="font-heading text-base font-bold text-[#063122] mt-0.5 break-all">connect@damacgroup.com</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <a href="mailto:connect@damacgroup.com?subject=Dubai%20Property%20Enquiry%20(India)"
+               class="btn-primary btn-sheen flex-1 py-2.5 rounded-full text-sm font-semibold font-heading text-center">Send Email</a>
+            <button type="button" data-copy="connect@damacgroup.com" class="copy-btn px-4 py-2.5 rounded-full text-sm font-medium text-[#37465a] bg-[#063122]/7 hover:bg-[#063122]/14 transition">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Office GPS & Official Portal Row -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <a href="https://promotions.damacproperties.com/ind/buy-property-in-dubai-from-india/" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-3xl p-6 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-4 min-w-0">
+            <span class="w-12 h-12 rounded-2xl bg-[#0062af]/10 text-[#0062af] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </span>
+            <div class="min-w-0">
+              <div class="font-heading text-base font-bold text-[#063122]">Official India Investor Portal</div>
+              <div class="text-sm text-[#37465a] truncate">promotions.damacproperties.com/ind</div>
+            </div>
+          </div>
+          <svg class="w-5 h-5 text-[#063122] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=DAMAC+Park+Towers+DIFC+Dubai" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-3xl p-6 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-4 min-w-0">
+            <span class="w-12 h-12 rounded-2xl bg-[#063122]/10 text-[#063122] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </span>
+            <div class="min-w-0">
+              <div class="font-heading text-base font-bold text-[#063122]">DAMAC Park Towers — Sales Office</div>
+              <div class="text-sm text-[#37465a] truncate">Trade Centre, DIFC, Dubai · Open GPS</div>
+            </div>
+          </div>
+          <svg class="w-5 h-5 text-[#063122] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 5: OFFICIAL SOCIAL CHANNELS & 1-TAP GOOGLE REVIEW -->
+    <section aria-labelledby="social-heading" class="space-y-6 reveal">
+      <div>
+        <p class="font-heading text-sm font-semibold uppercase tracking-wider text-[#063122]">Stay Connected</p>
+        <h2 id="social-heading" class="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-[#063122] mt-1">Official Social Channels</h2>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/damacofficial/" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-2xl p-5 flex flex-col items-start gap-3.5">
+          <span class="w-11 h-11 rounded-xl flex items-center justify-center text-white shadow-sm"
+                style="background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="font-heading text-sm font-semibold text-[#222926]">Instagram</div>
+            <div class="text-xs text-[#37465a] mt-0.5">@damacofficial</div>
+          </div>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/company/damac-properties/" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-2xl p-5 flex flex-col items-start gap-3.5">
+          <span class="w-11 h-11 rounded-xl bg-[#0A66C2] text-white flex items-center justify-center shadow-sm">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="font-heading text-sm font-semibold text-[#222926]">LinkedIn</div>
+            <div class="text-xs text-[#37465a] mt-0.5">DAMAC Properties</div>
+          </div>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/DAMACPropertiesOfficial" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-2xl p-5 flex flex-col items-start gap-3.5">
+          <span class="w-11 h-11 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shadow-sm">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="font-heading text-sm font-semibold text-[#222926]">Facebook</div>
+            <div class="text-xs text-[#37465a] mt-0.5">/DAMACProperties</div>
+          </div>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@DAMACOFFICIAL" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-2xl p-5 flex flex-col items-start gap-3.5">
+          <span class="w-11 h-11 rounded-xl bg-[#FF0000] text-white flex items-center justify-center shadow-sm">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="font-heading text-sm font-semibold text-[#222926]">YouTube</div>
+            <div class="text-xs text-[#37465a] mt-0.5">@DAMACOFFICIAL</div>
+          </div>
+        </a>
+
+        <!-- X -->
+        <a href="https://x.com/DAMACOfficial" target="_blank" rel="noopener noreferrer"
+           class="luxury-surface luxury-hover rounded-2xl p-5 flex flex-col items-start gap-3.5 col-span-2 sm:col-span-1">
+          <span class="w-11 h-11 rounded-xl bg-[#000000] text-white flex items-center justify-center shadow-sm">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="font-heading text-sm font-semibold text-[#222926]">X (Twitter)</div>
+            <div class="text-xs text-[#37465a] mt-0.5">@DAMACOfficial</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- 1-Tap Google Review Strip -->
+      <div class="luxury-surface rounded-3xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+        <div class="flex items-center gap-4">
+          <span class="w-12 h-12 rounded-2xl bg-white border border-[#063122]/12 flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="font-heading text-base font-bold text-[#063122]">Visited DAMAC Sales Office or Community?</h3>
+            <p class="text-sm text-[#37465a] mt-0.5">Share your experience with a quick one-tap Google Review.</p>
+          </div>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=DAMAC+Properties+Dubai"
+           target="_blank" rel="noopener noreferrer"
+           class="btn-primary btn-sheen px-7 py-3 rounded-full text-sm font-semibold font-heading whitespace-nowrap text-center">
+          Leave Google Review
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 6: PRIVATE INVESTOR ADVISORY (Split Clean Form) -->
+    <section id="enquiry-section" class="luxury-surface rounded-[2rem] p-7 sm:p-10 lg:p-12 scroll-mt-24 reveal">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="font-heading text-sm font-semibold uppercase tracking-wider text-[#063122]">India Investor Advisory</p>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-[#063122]">Get an Instant Call Back</h2>
+          <p class="text-sm sm:text-base text-[#37465a] leading-relaxed">
+            Receive official INR brochures, floor plans, Golden Visa guidance, and 50/50 payment schedules directly on WhatsApp or email.
+          </p>
+          <div class="pt-2 space-y-2 text-sm text-[#063122] font-medium">
+            <div>&#10003;&nbsp; 100% DLD Fee Waiver on select launches</div>
+            <div>&#10003;&nbsp; Direct Developer Pricing — Zero Brokerage</div>
+            <div>&#10003;&nbsp; Dedicated Dubai &amp; India Relationship Advisor</div>
+          </div>
+        </div>
+
+        <form id="enquiryForm" class="lg:col-span-7 space-y-4" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="eqName" class="block text-sm font-medium text-[#37465a] mb-1.5">Full Name</label>
+              <input id="eqName" type="text" required placeholder="Your Name"
+                     class="w-full px-4 py-3 rounded-xl text-sm bg-white/90 border border-[#063122]/15 focus:outline-none focus:border-[#063122] focus:bg-white transition" />
+            </div>
+            <div>
+              <label for="eqPhone" class="block text-sm font-medium text-[#37465a] mb-1.5">Phone / WhatsApp</label>
+              <input id="eqPhone" type="tel" required placeholder="+91 98XXX XXXXX"
+                     class="w-full px-4 py-3 rounded-xl text-sm bg-white/90 border border-[#063122]/15 focus:outline-none focus:border-[#063122] focus:bg-white transition" />
+            </div>
+          </div>
+          <div>
+            <label for="eqProject" class="block text-sm font-medium text-[#37465a] mb-1.5">Project of Interest</label>
+            <select id="eqProject" class="w-full px-4 py-3 rounded-xl text-sm bg-white/90 border border-[#063122]/15 focus:outline-none focus:border-[#063122] focus:bg-white transition">
+              <option value="DAMAC Hills | LILAC (From INR 1.9 Cr*)">DAMAC Hills | LILAC (From INR 1.9 Cr*)</option>
+              <option value="DAMAC Islands 2 — 5-BR Townhouses (From INR 9.2 Cr*)">DAMAC Islands 2 — 5-BR Townhouses (From INR 9.2 Cr*)</option>
+              <option value="DAMAC Riverside Views (From INR 3.5 Cr*)">DAMAC Riverside Views (From INR 3.5 Cr*)</option>
+              <option value="DAMAC District (From INR 3.3 Cr*)">DAMAC District (From INR 3.3 Cr*)</option>
+              <option value="DAMAC Lagoons Valencia (From INR 3.4 Cr*)">DAMAC Lagoons Valencia (From INR 3.4 Cr*)</option>
+              <option value="Chelsea Residences (From INR 6.7 Cr*)">Chelsea Residences (From INR 6.7 Cr*)</option>
+              <option value="Safa Gate / Safa Two (From INR 5.6 Cr*)">Safa Gate / Safa Two (From INR 5.6 Cr*)</option>
+              <option value="DAMAC Lagoon Views (From INR 4.7 Cr*)">DAMAC Lagoon Views (From INR 4.7 Cr*)</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+            <button type="submit" class="btn-wa btn-sheen py-3.5 rounded-full text-sm font-semibold font-heading">
+              Send via WhatsApp
+            </button>
+            <button id="emailEnquiryBtn" type="button" class="btn-primary btn-sheen py-3.5 rounded-full text-sm font-semibold font-heading">
+              Send via Email
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center pt-8 border-t border-[#063122]/10 space-y-2.5 text-[#37465a] reveal">
+      <img id="footerLogo" src="https://images.ctfassets.net/zoq5l15g49wj/3lLGhTgmvt67TI80F2Pirf/817e034874fbe8a01f8e8cd1158ebaf8/DAMAC_EN_-_BLACK.png?fm=webp&w=360&fit=pad&q=100"
+           alt="DAMAC" referrerpolicy="no-referrer" class="h-6 w-auto mx-auto opacity-85" />
+      <div id="footerFallback" class="hidden font-heading text-base font-bold tracking-[0.22em] text-[#063122]">DAMAC</div>
+      <p class="text-sm font-medium pt-1">DAMAC Park Towers, Trade Centre - DIFC · Executive Heights, Dubai · DAMAC Hills Happiness Centre</p>
+      <p class="text-xs text-[#505050]">*Terms and conditions apply. Prices subject to unit availability. Track record figures as of Dec, 2025.</p>
+    </footer>
+  </main>
+
+  <!-- IMAGE LIGHTBOX & PROPERTY MODAL -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div id="modalBox" class="luxury-surface w-full max-w-2xl rounded-3xl overflow-hidden relative">
+      <button id="closeModalBtn" type="button" aria-label="Close modal"
+              class="w-10 h-10 rounded-full bg-black/65 text-white flex items-center justify-center absolute top-4 right-4 z-10 hover:bg-black/85 transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <div class="aspect-[16/10] w-full bg-[#072319] overflow-hidden">
+        <img id="modalImg" src="" alt="" referrerpolicy="no-referrer" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-6 sm:p-7 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="modalLoc" class="text-sm font-medium text-[#37465a]"></span>
+          <span id="modalPrice" class="font-heading text-sm font-semibold text-[#063122] bg-[#063122]/10 px-3.5 py-1 rounded-full"></span>
+        </div>
+        <h3 id="modalTitle" class="font-heading text-xl font-bold text-[#063122]"></h3>
+        <p id="modalDesc" class="text-sm text-[#37465a] leading-relaxed"></p>
+        <div class="grid grid-cols-2 gap-3 pt-3">
+          <a id="modalWa" href="https://api.whatsapp.com/send?phone=97144016341" target="_blank" rel="noopener noreferrer"
+             class="btn-wa btn-sheen py-3 rounded-full text-sm font-semibold font-heading text-center">WhatsApp Brochure</a>
+          <a href="tel:+97144016160" class="btn-primary btn-sheen py-3 rounded-full text-sm font-semibold font-heading text-center">Call Sales Desk</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast-exit fixed bottom-6 left-1/2 z-50 px-6 py-3 rounded-full bg-[#063122] text-white text-sm font-semibold shadow-xl transition-all duration-200">
+    Copied
+  </div>
+
+  <script>
+    const ICONIC_PROPERTIES = [
+      {
+        name: "DAMAC Riverside Views",
+        location: "Dubai Investment Park 2, UAE",
+        price: "From INR 3.5 Cr*",
+        desc: "Contemporary waterfront living in Dubai's premier riverside wellness community.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/5w09u48Nj1JLVJJqqNdByy/f8c113f6451c1c3d087412cdd89842ef/Desktop.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/2oinspeYqJiCjerO3PX5w1/46f037cb417a597fbd101192241a0a28/Riverside_Views-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      },
+      {
+        name: "DAMAC Islands 2",
+        location: "Dubailand, Dubai, UAE",
+        price: "From INR 9.2 Cr*",
+        desc: "5-BR Townhouses with Pay Like Four Live in Five offer — 16% down payment + 100% DLD waiver.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/45ImYJagKjYj5hpJ5mPOA6/641be0e1ff6cfe81ee9e9b2883f3531a/DAMAC_Islands_2-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/54WCaPym0QroLyiiDjLR2P/162ddf3d870e3b194518171ad311e914/DAMAC_Islands_2-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      },
+      {
+        name: "DAMAC District",
+        location: "Dubailand, Dubai, UAE",
+        price: "From INR 3.3 Cr*",
+        desc: "Modern residential apartments in the heart of DAMAC's established master community.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/2WYFPvfaZlypmgWfmYqfcH/c4d8dfc4d74917c498665cfef366026b/DAMAC_District-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/5xvD2Z62odyPuvNWXJ2bp2/c41d0edc285d55453df0e713ee431843/DAMAC_District-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      },
+      {
+        name: "DAMAC Lagoons Valencia",
+        location: "Dubailand, Dubai, UAE",
+        price: "From INR 3.4 Cr*",
+        desc: "Mediterranean-inspired residences surrounded by crystal lagoons and resort leisure.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/4arcgGdM47wJvH4vWGKk0T/68c5a3059233b3778a47f868a045daf6/DAMAC_Lagoons_District-Gallery-00.jpg?fm=webp&w=1600&q=85",
+        fallbackImg: "https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915381-0-DAMAC-Lagoons-deskto.webp"
+      },
+      {
+        name: "Chelsea Residences",
+        location: "Dubailand, Dubai, UAE",
+        price: "From INR 6.7 Cr*",
+        desc: "Signature branded residences by DAMAC crafted for elevated coastal & urban living.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/3ACFCoKPvL8GqiFqFx2OpS/d552a0e2d40ed28eb708aef5c36a5add/Chelsea_Residences-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/1ekJe0zSQqUN4LwZB8Y7Ux/9ca4fca5b30bd47a406d380fbc7ee6cb/Chelsea_Residences-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      },
+      {
+        name: "Safa Gate",
+        location: "Dubai Maritime City, UAE",
+        price: "From INR 5.6 Cr*",
+        desc: "Iconic architectural tower combining maritime skyline views with central Dubai access.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/6VOwr7mQm0abHHFBPlScJQ/50d2bd6b8668780db4363b71ddc5b032/Safa_Gate-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/1uTPuD0DfOEqUEmGb5qIiT/f8856bbc25d541dc10bfb5bf2111cb40/Safa_Gate-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      },
+      {
+        name: "Safa Two",
+        location: "Sheikh Zayed Road, Dubai, UAE",
+        price: "From INR 10.4 Cr*",
+        desc: "Ultra-luxury branded residences on Sheikh Zayed Road designed with de GRISOGONO.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/71D7j43bw7TPmozEKH6CA4/151950e7ab8eceaafa4cb6b0e0bd18d4/Safa_Two-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/1kSwBAszTBHKnMTRtoGhqc/21ec8d1cf60f43bd6fdd4ac7f598c58f/Safa_Two_de_GRISOGONO_-_Tower_B-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      },
+      {
+        name: "DAMAC Lagoon Views",
+        location: "Sheikh Zayed Road, Dubai, UAE",
+        price: "From INR 4.7 Cr*",
+        desc: "Panoramic lagoon-facing apartments blending Mediterranean aesthetics with high yield potential.",
+        img: "https://images.ctfassets.net/zoq5l15g49wj/22CLlf9sFfltchWJfZCMFL/726fdcec8e27b16bd86695dac38a5bfe/DAMAC_Lagoon_Views-Homepage_Hero_16x9.jpg?fm=webp&w=2048&q=80&fit=fill&h=1536",
+        fallbackImg: "https://images.ctfassets.net/zoq5l15g49wj/1nr0xB49RjFDms3lvAcN3H/44f6c77bbce282ae8a08044b47cdf15a/DAMAC_Lagoon_Views-Gallery-00.jpg?fm=webp&w=1600&q=85"
+      }
+    ];
+
+    const MASTER_COMMUNITIES = [
+      {
+        name: "DAMAC Lagoons",
+        location: "Dubailand · 45 Million Sq. Ft.",
+        desc: "Mediterranean living redefined — a 45 million sq. ft. crystal lagoon haven.",
+        img: "https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915381-0-DAMAC-Lagoons-deskto.webp"
+      },
+      {
+        name: "DAMAC Hills",
+        location: "Dubailand · 42 Million Sq. Ft.",
+        desc: "A self-sustained 42 million sq. ft. golf community home to Trump International Golf Club Dubai.",
+        img: "https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915383-0-DAMAC-Hills-desktop-.webp"
+      },
+      {
+        name: "DAMAC Riverside",
+        location: "Dubai Investment Park 2",
+        desc: "Dubai's premier riverside community built around wellness, dining, and water-inspired living.",
+        img: "https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915380-0-DAMAC-Riverside-desk.webp"
+      },
+      {
+        name: "Couture by Cavalli",
+        location: "Dubai Waterfront",
+        desc: "Ultra-exclusive designer residences crafted in collaboration with Roberto Cavalli.",
+        img: "https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915386-0-Couture-by-Cavalli-d.webp"
+      },
+      {
+        name: "DAMAC Bay by Cavalli",
+        location: "Dubai Harbour",
+        desc: "Seafront designer residences by Cavalli overlooking the Arabian Gulf and Dubai Harbour.",
+        img: "https://v.fastcdn.co/cdn-cgi/image/f=auto,q=95,fit=scale-down,width=1600/u/a43967b2/65915385-0-DAMAC-Bay-by-Cavalli.webp"
+      }
+    ];
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("toast-exit");
+      el.classList.add("toast-enter");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("toast-enter");
+        el.classList.add("toast-exit");
+      }, 2400);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast(label); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    // Render 8 Iconic Properties (Spacious 3-col cards with guaranteed HD fallback)
+    document.getElementById("iconicGrid").innerHTML = ICONIC_PROPERTIES.map((p, idx) => `
+      <button type="button" data-prop-idx="${idx}"
+              style="transition-delay: ${(idx % 3) * 65}ms;"
+              class="prop-card luxury-surface luxury-hover rounded-3xl overflow-hidden text-left flex flex-col reveal">
+        <div class="aspect-[16/10] w-full bg-[#072319] overflow-hidden relative">
+          <img src="${p.img}" data-fallback="${p.fallbackImg}" alt="${p.name}" referrerpolicy="no-referrer" class="prop-img w-full h-full object-cover" />
+          <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full text-xs font-semibold font-heading bg-[#072319]/82 text-white backdrop-blur-md border border-white/15">
+            ${p.price}
+          </span>
+        </div>
+        <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4">
+          <div>
+            <h3 class="font-heading text-base font-bold text-[#063122] leading-snug">${p.name}</h3>
+            <p class="text-sm text-[#37465a] mt-1">${p.location}</p>
+          </div>
+          <div class="pt-3 border-t border-[#063122]/8 flex items-center justify-between gap-2">
+            <span class="text-xs font-medium text-[#37465a]">Official Brochure &amp; Plan</span>
+            <span class="font-heading text-sm font-semibold text-[#063122]">Explore <span class="prop-arrow">&rarr;</span></span>
+          </div>
+        </div>
+      </button>
+    `).join("");
+
+    // Render 5 Master Communities
+    document.getElementById("communitiesGrid").innerHTML = MASTER_COMMUNITIES.map((c, idx) => `
+      <button type="button" data-comm-idx="${idx}"
+              class="prop-card luxury-surface luxury-hover rounded-3xl overflow-hidden text-left w-full flex flex-col ${idx === 0 ? "md:col-span-2" : ""}">
+        <div class="${idx === 0 ? "aspect-[16/9] md:aspect-[21/10]" : "aspect-[16/10]"} w-full bg-[#072319] overflow-hidden relative">
+          <img src="${c.img}" alt="${c.name}" referrerpolicy="no-referrer" class="prop-img w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#072319]/90 via-[#072319]/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-5 right-5">
+            <p class="text-xs font-medium text-emerald-200">${c.location}</p>
+            <h3 class="font-heading text-lg font-bold text-white mt-0.5">${c.name}</h3>
+          </div>
+        </div>
+        <div class="px-5 py-4 text-sm text-[#37465a] flex items-center justify-between gap-3">
+          <span class="leading-relaxed">${c.desc}</span>
+          <span class="font-heading text-sm font-semibold text-[#063122] shrink-0"><span class="prop-arrow">&rarr;</span></span>
+        </div>
+      </button>
+    `).join("");
+
+    // Safe Image Fallback (Swap to Verified Gallery-00 if Primary Ever Fails)
+    document.querySelectorAll("img[data-fallback]").forEach(img => {
+      img.addEventListener("error", () => {
+        const fb = img.getAttribute("data-fallback");
+        if (fb && img.src !== fb) {
+          img.src = fb;
+        }
+      });
+    });
+
+    // Animated Counter for Why Dubai
+    let statsAnimated = false;
+    function animateCounters() {
+      if (statsAnimated) return;
+      statsAnimated = true;
+      document.querySelectorAll(".stat-counter").forEach(el => {
+        const target = Number(el.getAttribute("data-target"));
+        const suffix = el.getAttribute("data-suffix") || "";
+        const duration = 900;
+        const start = performance.now();
+        function step(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(target * eased).toLocaleString("en-US") + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }
+
+    // Segmented Tab Switching
+    function switchTab(tab) {
+      const btn = document.querySelector(`#segTabs button[data-tab="${tab}"]`);
+      if (!btn) return;
+      const idx = Number(btn.getAttribute("data-idx") || 0);
+      const indicator = document.getElementById("segIndicator");
+      if (indicator) indicator.style.transform = `translateX(${idx * 100}%)`;
+      document.querySelectorAll("#segTabs button").forEach(b => {
+        b.classList.remove("active");
+        b.classList.add("text-[#37465a]");
+      });
+      btn.classList.add("active");
+      btn.classList.remove("text-[#37465a]");
+      ["properties", "communities", "whydubai"].forEach(id => {
+        const panel = document.getElementById("panel-" + id);
+        if (id === tab) {
+          panel.classList.remove("hidden");
+          panel.classList.remove("tab-panel-anim");
+          void panel.offsetWidth;
+          panel.classList.add("tab-panel-anim");
+        } else {
+          panel.classList.add("hidden");
+        }
+      });
+      if (tab === "whydubai") animateCounters();
+    }
+
+    document.getElementById("segTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-tab]");
+      if (btn) switchTab(btn.getAttribute("data-tab"));
+    });
+
+    document.querySelectorAll(".jump-tab").forEach(link => {
+      link.addEventListener("click", () => {
+        const targetTab = link.getAttribute("data-jump-tab");
+        if (targetTab) switchTab(targetTab);
+      });
+    });
+
+    // Scroll Progress Bar
+    window.addEventListener("scroll", () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min((window.scrollY / docHeight) * 100, 100) : 0;
+      const bar = document.getElementById("scrollProgress");
+      if (bar) bar.style.width = pct + "%";
+    }, { passive: true });
+
+    // Scroll Reveal Observer
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+      document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    } else {
+      document.querySelectorAll(".reveal").forEach(el => el.classList.add("in-view"));
+    }
+
+    // Lightbox Modal
+    function openModal(item) {
+      const modalImg = document.getElementById("modalImg");
+      modalImg.src = item.img;
+      modalImg.alt = item.name;
+      modalImg.onerror = () => {
+        if (item.fallbackImg && modalImg.src !== item.fallbackImg) modalImg.src = item.fallbackImg;
+      };
+      document.getElementById("modalLoc").textContent = item.location;
+      document.getElementById("modalPrice").textContent = item.price || "Master Community";
+      document.getElementById("modalTitle").textContent = item.name;
+      document.getElementById("modalDesc").textContent = item.desc;
+      document.getElementById("modalWa").href = `https://api.whatsapp.com/send?phone=97144016341&text=${encodeURIComponent("Hi DAMAC team, please share the official brochure and payment plan for " + item.name + ".")}`;
+      const m = document.getElementById("lightboxModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex", "modal-open");
+    }
+
+    function closeModal() {
+      const m = document.getElementById("lightboxModal");
+      m.classList.add("hidden");
+      m.classList.remove("flex", "modal-open");
+    }
+
+    document.getElementById("iconicGrid").addEventListener("click", (e) => {
+      const card = e.target.closest("button[data-prop-idx]");
+      if (card) openModal(ICONIC_PROPERTIES[Number(card.getAttribute("data-prop-idx"))]);
+    });
+
+    document.getElementById("communitiesGrid").addEventListener("click", (e) => {
+      const card = e.target.closest("button[data-comm-idx]");
+      if (card) openModal(MASTER_COMMUNITIES[Number(card.getAttribute("data-comm-idx"))]);
+    });
+
+    document.getElementById("closeModalBtn").addEventListener("click", closeModal);
+    document.getElementById("lightboxModal").addEventListener("click", (e) => {
+      if (e.target.id === "lightboxModal") closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeModal();
+    });
+
+    // Copy & Share Buttons
+    document.querySelectorAll(".copy-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const val = btn.getAttribute("data-copy");
+        copyText(val, "Copied: " + val);
+      });
+    });
+
+    document.getElementById("shareHubBtn").addEventListener("click", () => {
+      copyText("https://promotions.damacproperties.com/ind/buy-property-in-dubai-from-india/", "DAMAC Investor Hub link copied");
+    });
+
+    // vCard Download
+    document.getElementById("downloadVcfBtn").addEventListener("click", () => {
+      const vcf = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "FN:DAMAC Properties Dubai",
+        "ORG:DAMAC Properties",
+        "TEL;TYPE=WORK,VOICE:+97144016160",
+        "TEL;TYPE=CELL,VOICE:+97144016341",
+        "EMAIL;TYPE=PREF,INTERNET:connect@damacgroup.com",
+        "ADR;TYPE=WORK:;;DAMAC Park Towers, Trade Centre - DIFC;Dubai;;;United Arab Emirates",
+        "URL:https://promotions.damacproperties.com/ind/buy-property-in-dubai-from-india/",
+        "END:VCARD"
+      ].join("\r\n");
+      const blob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "DAMAC_Properties_Dubai.vcf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      showToast("DAMAC Properties contact saved (.vcf)");
+    });
+
+    // Enquiry Form
+    function getEnquiryPayload() {
+      const name = document.getElementById("eqName").value.trim();
+      const phone = document.getElementById("eqPhone").value.trim();
+      const proj = document.getElementById("eqProject").value;
+      if (!name || !phone) {
+        showToast("Please enter your name and phone number");
+        return null;
+      }
+      return { name, phone, proj };
+    }
+
+    document.getElementById("enquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const p = getEnquiryPayload();
+      if (!p) return;
+      const text = `Hi DAMAC Properties team, I am ${p.name} (${p.phone}). Please share the brochure and payment plan for ${p.proj}.`;
+      window.open(`https://api.whatsapp.com/send?phone=97144016341&text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+      showToast("Opening WhatsApp with your enquiry");
+    });
+
+    document.getElementById("emailEnquiryBtn").addEventListener("click", () => {
+      const p = getEnquiryPayload();
+      if (!p) return;
+      const subject = encodeURIComponent(`Dubai Property Enquiry — ${p.proj}`);
+      const body = encodeURIComponent(`Name: ${p.name}\nPhone: ${p.phone}\nProject: ${p.proj}\n\nPlease share the official INR brochure and payment plan.`);
+      window.location.href = `mailto:connect@damacgroup.com?subject=${subject}&body=${body}`;
+      showToast("Email enquiry ready");
+    });
+
+    // Logo fallbacks
+    function bindImgFallback(imgId, fallbackId) {
+      const img = document.getElementById(imgId);
+      const fb = document.getElementById(fallbackId);
+      if (!img || !fb) return;
+      img.addEventListener("error", () => {
+        img.classList.add("hidden");
+        fb.classList.remove("hidden");
+      });
+    }
+    bindImgFallback("damacHeaderLogo", "damacHeaderFallback");
+    bindImgFallback("lilacLogo", "lilacFallback");
+    bindImgFallback("islandsLogo", "islandsFallback");
+    bindImgFallback("footerLogo", "footerFallback");
+  </script>
+</body>
+</html>
